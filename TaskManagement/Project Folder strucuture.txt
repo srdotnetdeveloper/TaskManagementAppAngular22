@@ -1,0 +1,66 @@
+src/
+│
+├── app/
+│   │
+│   ├── core/
+│   │   ├── auth/
+│   │   │   ├── auth.service.ts
+│   │   │   ├── auth.guard.ts
+│   │   │   └── permission.service.ts
+│   │   │
+│   │   ├── http/
+│   │   │   ├── auth.interceptor.ts
+│   │   │   ├── error.interceptor.ts
+│   │   │   └── loading.interceptor.ts
+│   │   │
+│   │   ├── layout/
+│   │   │   ├── header/
+│   │   │   ├── sidebar/
+│   │   │   └── main-layout/
+│   │   │
+│   │   └── config/
+│   │       └── app.config.ts
+│   │
+│   ├── features/
+│   │   ├── patients/
+│   │   │   ├── pages/
+│   │   │   │   ├── patient-list/
+│   │   │   │   ├── patient-details/
+│   │   │   │   └── patient-create/
+│   │   │   │
+│   │   │   ├── components/
+│   │   │   ├── data-access/
+│   │   │   │   ├── patient-api.service.ts
+│   │   │   │   ├── patient.store.ts
+│   │   │   │   └── patient.models.ts
+│   │   │   │
+│   │   │   ├── services/
+│   │   │   └── patients.routes.ts
+│   │   │
+│   │   ├── providers/
+│   │   │   ├── pages/
+│   │   │   ├── components/
+│   │   │   ├── data-access/
+│   │   │   └── providers.routes.ts
+│   │   │
+│   │   ├── claims/
+│   │   │   ├── pages/
+│   │   │   ├── components/
+│   │   │   ├── data-access/
+│   │   │   └── claims.routes.ts
+│   │   │
+│   │   └── dashboard/
+│   │
+│   ├── shared/
+│   │   ├── components/
+│   │   ├── directives/
+│   │   ├── pipes/
+│   │   ├── validators/
+│   │   └── models/
+│   │
+│   ├── app.routes.ts
+│   └── app.ts
+│
+├── environments/
+├── styles/
+└── main.ts

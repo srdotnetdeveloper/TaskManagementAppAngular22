@@ -1,0 +1,21 @@
+
+#!/bin/sh
+
+echo "Checking files before commit..."
+
+# Block sensitive files
+BLOCKED_PATTERN='(^|/)(\.env|\.env\..*|appsettings\.Development\.json|.*\.pfx|.*\.p12|.*\.key|.*\.publishsettings)$'
+
+FILES=$(git diff --cached --name-only --diff-filter=ACM)
+
+for FILE in $FILES
+do
+    if echo "$FILE" | grep -Eq "$BLOCKED_PATTERN"; then
+        echo "ERROR: Restricted file detected: $FILE"
+        echo "Commit blocked!"
+        exit 1
+    fi
+done
+
+echo "Validation successful."
+exit 0
